@@ -32,34 +32,6 @@
 
 ---
 
-## 📁 Project Structure
-
-```
-CppClient/
-├── src/main/java/com/cppclient/     # Java source
-│   ├── CppClient.java               # Main client class
-│   ├── CppClientMod.java            # Fabric mod entrypoint
-│   ├── CppNative.java               # JNI native method declarations
-│   ├── events/                      # Fabric event handlers
-│   ├── gui/clickgui/                # ClickGUI (Java Screen)
-│   ├── mixins/                      # Fabric mixins
-│   └── modules/                     # Module system
-│       ├── impl/misc/               # Aimbot, KillAura, CoordLogger, ChatLogger
-│       ├── impl/movement/           # Flight, Velocity
-│       ├── impl/player/             # AutoTotem
-│       └── impl/render/             # ESP
-├── native/src/                      # C++ source
-│   ├── main/                        # JNI bridge, file_util
-│   ├── modules/                     # aimbot, esp, killaura, autototem, velocity, flight, coordlogger, chatlogger
-│   ├── utils/                       # math_utils, game_utils
-│   ├── optimizations/               # OS-specific optimizers (Linux/Windows)
-│   ├── info/                        # System info (OS, CPU, GPU, RAM, Kernel, Java)
-│   └── safe/                        # Safety wrappers (JNI, math, file, memory, signal)
-└── build.gradle                     # Gradle build (Java 21, Fabric Loom 1.16)
-```
-
----
-
 ## 🚀 Getting Started
 
 ### Prerequisites
