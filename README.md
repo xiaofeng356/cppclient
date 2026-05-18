@@ -1,4 +1,4 @@
-# 🖥️ Cpp Client — A Fabric Minecraft Utility Client
+# <img src="https://raw.githubusercontent.com/xiaofeng356/cppclient/main/src/main/resources/assets/cppclient/icon.png" width="40" height="40" style="vertical-align: middle;"> Cpp Client — A Fabric Minecraft Utility Client
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.4-brightgreen)](https://minecraft.net)
