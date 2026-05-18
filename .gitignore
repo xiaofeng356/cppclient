@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+!build/native/*.so
+!build/native/*.dll
+!build/native/*.dylib
+!build/native/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Native
+native/build/
+
+# Minecraft
+run/
+
+# Logs
+*.log

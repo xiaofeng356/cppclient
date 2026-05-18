@@ -1,0 +1,22 @@
+{
+    "schemaVersion": 1,
+    "id": "cppclient",
+    "version": "${version}",
+    "name": "Cpp Client",
+    "description": "High-performance C++ client for Minecraft",
+    "authors": ["CppClient"],
+    "contact": {},
+    "license": "All Rights Reserved",
+    "icon": "assets/cppclient/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "client": ["com.cppclient.CppClientMod"]
+    },
+    "mixins": ["cppclient.mixins.json"],
+    "depends": {
+        "fabricloader": ">=0.16.9",
+        "minecraft": "~1.21.4",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}
