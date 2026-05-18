@@ -72,7 +72,7 @@ CppClient/
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/CppClient.git
+git clone https://github.com/xiaofeng356/CppClient.git
 cd CppClient
 
 # Build native library + Java + run

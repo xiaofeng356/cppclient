@@ -4,9 +4,9 @@
     "version": "${version}",
     "name": "Cpp Client",
     "description": "High-performance C++ client for Minecraft",
-    "authors": ["CppClient"],
+    "authors": ["xiaofeng356"],
     "contact": {},
-    "license": "All Rights Reserved",
+    "license": "MIT",
     "icon": "assets/cppclient/icon.png",
     "environment": "client",
     "entrypoints": {
